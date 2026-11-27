@@ -1,0 +1,37 @@
+*{
+    text-align: justify;
+}
+.title{
+    background-color: lightblue;
+    border-radius: 20px;
+    text-align: center;
+    color: green;
+    padding: 10px;
+}
+#BoyanSlat{
+    border: 5px solid blue; 
+    border-radius: 10px;
+    width: 30%;
+    float: right;
+    margin: 10px;
+}
+main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+article{
+    width: 30%;
+    min-width: 350px;
+    padding: 10px;
+}
+#plastik{
+    width: 100%;
+    height: auto;
+}
+footer p{
+    text-align: center;
+}
+article h2{
+    color: blue;
+}
